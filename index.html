@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en" data-theme="gruvbox" data-mode="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="PlanFit estimates which API plan tier fits your monthly request volume cheapest, and copies a Slack-ready summary in one click." />
+    <title>PlanFit — Usage Tier Estimator for Remote Teams</title>
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23282828'/%3E%3Crect x='6' y='18' width='5' height='8' fill='%2383a598'/%3E%3Crect x='13' y='12' width='5' height='14' fill='%23b8bb26'/%3E%3Crect x='20' y='6' width='5' height='20' fill='%23fe8019'/%3E%3C/svg%3E"
+    />
+    <script>
+      try {
+        var m = localStorage.getItem('planfit:mode');
+        if (m === 'light' || m === 'dark') {
+          document.documentElement.setAttribute('data-mode', m);
+        }
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
